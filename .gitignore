@@ -1,0 +1,24 @@
+# Python environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints (optional: keep data.pth if small, but ignore temporary dumps)
+# data.pth is small (~14KB), so it can be committed to run without retraining.
+
+# Operating system / IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+scratch/

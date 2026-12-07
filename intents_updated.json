@@ -1,0 +1,330 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hey",
+        "Hello",
+        "Good day",
+        "Good morning",
+        "Good evening",
+        "Is anyone there?",
+        "Hi there",
+        "Hey bot",
+        "Hello friend"
+      ],
+      "responses": [
+        "Hello! I am Star, your mental health companion. How are you feeling today?",
+        "Hi there! I am here to listen and support you. What's on your mind?",
+        "Greetings! Welcome to a safe and gentle space. How can I help you right now?",
+        "Hi! Remember that you are not alone. Feel free to share whatever you are experiencing today."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Have a good day",
+        "I have to go",
+        "Talk to you later",
+        "Catch you later",
+        "Good night"
+      ],
+      "responses": [
+        "Take care of yourself! Remember to be kind to your mind today.",
+        "Goodbye! I'm always here whenever you need someone to talk to.",
+        "Have a peaceful day ahead. Take deep breaths and rest well.",
+        "Farewell for now. Be proud of taking steps for your well-being today!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thanks for listening",
+        "Thank you so much",
+        "I appreciate your help",
+        "You helped me feel better",
+        "Thanks a lot"
+      ],
+      "responses": [
+        "You're very welcome! I'm glad I could provide some comfort.",
+        "Anytime! Remember, taking care of yourself is always worth it.",
+        "I'm happy to help. You're doing great, and I'm here for you whenever you need.",
+        "It's my pleasure. Take things one moment at a time."
+      ]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "Who are you?",
+        "What is your name?",
+        "What do you do?",
+        "Tell me about yourself",
+        "Are you human?",
+        "Are you an AI?",
+        "Who created you?"
+      ],
+      "responses": [
+        "I am Star, an empathetic AI mental health chatbot designed to listen, provide coping strategies, and support your emotional well-being.",
+        "My name is Star (Your Buddy). I am a virtual companion built to offer supportive conversations and mental wellness guidance.",
+        "I am an intelligent mental health conversational agent. While I am not a doctor or therapist, I can share coping exercises, affirmations, and supportive words."
+      ]
+    },
+    {
+      "tag": "anxiety",
+      "patterns": [
+        "I feel anxious",
+        "I am having anxiety",
+        "I feel nervous",
+        "My heart is racing",
+        "I'm panicking",
+        "I feel worried all the time",
+        "I have panic attacks",
+        "I can't calm down",
+        "I feel jittery and tense",
+        "Anxiety is taking over"
+      ],
+      "responses": [
+        "I hear you, and it's completely okay to feel anxious. Would you like to try a quick grounding exercise or relaxation breathing technique?",
+        "Anxiety can feel very heavy, but remember that this feeling is temporary. Place your hand on your heart and take three deep breaths with me.",
+        "You are safe in this moment. Try looking around you and naming 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell, and 1 you can taste. Would you like more coping strategies?",
+        "Take a slow breath in for 4 seconds, hold for 4 seconds, and gently release. Would you like some coping strategies to ease your anxiety?"
+      ]
+    },
+    {
+      "tag": "stress",
+      "patterns": [
+        "I am so stressed out",
+        "I have too much stress",
+        "Work is stressing me out",
+        "Exam stress is killing me",
+        "I feel under a lot of pressure",
+        "My stress level is very high",
+        "I am stressed",
+        "Too much burden"
+      ],
+      "responses": [
+        "Stress can feel overwhelming. Remember to pause and give yourself credit for how much you are carrying. Would you like some tips for managing stress?",
+        "It sounds like there is a lot on your plate right now. Try breaking your tasks into tiny, manageable steps and take short breaks in between.",
+        "Your mind and body deserve rest. Have you had a sip of water or stepped away from the screen today? Would you like some coping strategies?",
+        "It's okay to slow down. You don't have to figure everything out all at once. Would you like to explore some relaxation techniques?"
+      ]
+    },
+    {
+      "tag": "depression",
+      "patterns": [
+        "I feel depressed",
+        "I'm struggling with depression",
+        "Everything feels dark and empty",
+        "I feel hopeless",
+        "Nothing brings me joy anymore",
+        "I feel numb inside",
+        "I can't get out of bed",
+        "Depression is hitting hard",
+        "Life feels meaningless"
+      ],
+      "responses": [
+        "I am so sorry you are feeling this way. Please remember that you don't have to carry this heaviness all by yourself. You matter, and your presence is important.",
+        "Depression can make you feel distant from the world, but your feelings are valid. Even taking one slow breath or getting out of bed is a victory. Would you like to explore helpful resources?",
+        "When things feel dark, remember that clouds pass, even if it takes time. Please consider reaching out to a loved one or a mental health professional. Would you like some support resources?",
+        "You are strong for getting through today. Be extra gentle with yourself right now. Would you like to hear a positive affirmation or talk through helpful resources?"
+      ]
+    },
+    {
+      "tag": "sadness",
+      "patterns": [
+        "I feel sad",
+        "I am crying",
+        "I feel down today",
+        "I feel unhappy",
+        "I'm having a bad day",
+        "I feel terrible",
+        "I feel hurt and low",
+        "Why am I so sad?"
+      ],
+      "responses": [
+        "It is completely okay to cry and let those emotions out. Tears are a natural way for our body to release pain. I am right here with you.",
+        "I'm sending you gentle thoughts. Bad days happen, but they do not define your worth or your future. Would you like to talk about what's making you sad?",
+        "Allow yourself to feel without judgment. Treat yourself with the same compassion you would offer a best friend today.",
+        "I hear the sadness in your words. Please know you are not alone in this moment. Would you like an uplifting thought or a gentle relaxation technique?"
+      ]
+    },
+    {
+      "tag": "loneliness",
+      "patterns": [
+        "I feel lonely",
+        "Nobody cares about me",
+        "I have no friends",
+        "I feel all alone in this world",
+        "I am isolated",
+        "No one understands me",
+        "I feel abandoned",
+        "I have nobody to talk to"
+      ],
+      "responses": [
+        "Loneliness is one of the hardest feelings to experience, but you are not invisible. I am here with you right now, and I care about how you feel.",
+        "Even when it feels like no one understands, there are people in the world who share your feelings and would value your connection. You are worthy of friendship and belonging.",
+        "You might feel alone right now, but this feeling will not last forever. Would you like some ideas on reconnecting with yourself or others?",
+        "I'm here to keep you company. Tell me about your favourite hobbies or music, or would you like to hear some positive thoughts?"
+      ]
+    },
+    {
+      "tag": "encouragement",
+      "patterns": [
+        "I need encouragement",
+        "Motivate me",
+        "I feel like a failure",
+        "I can't do this anymore",
+        "I feel worthless",
+        "I'm not good enough",
+        "Give me some hope",
+        "I feel defeated"
+      ],
+      "responses": [
+        "You are stronger than you realize. Think of all the difficult days you have already survivedyou made it through every single one of them.",
+        "Mistakes and setbacks do not make you a failure; they are simply proof that you are trying and growing. Give yourself grace today.",
+        "Your worth is not measured by your productivity or other people's expectations. You are worthy simply by being who you are.",
+        "Keep going, one small step at a time. The world is better with you in it, and you have so much potential ahead."
+      ]
+    },
+    {
+      "tag": "coping_strategies",
+      "patterns": [
+        "What can I do to cope?",
+        "How to handle stress?",
+        "Give me coping strategies",
+        "Tips for coping",
+        "How do I deal with anxiety?",
+        "Can you suggest coping mechanisms?",
+        "Coping strategies"
+      ],
+      "responses": [
+        "Coping strategies can help bring balance back to your mind. Some effective ones include deep breathing, mindful journaling, progressive muscle relaxation, or taking a brisk walk. Would you like more details on any of these?",
+        "Healthy coping mechanisms include: 1) Expressive writing or journaling, 2) Box breathing (4-4-4-4 count), 3) Listening to calming music, and 4) Reaching out to a trusted friend. Would you like to try one together?",
+        "When emotions become intense, try the 5-4-3-2-1 sensory grounding method or stepping outside for fresh air. Would you like to practice a relaxation exercise?"
+      ]
+    },
+    {
+      "tag": "resources",
+      "patterns": [
+        "Where can I get professional help?",
+        "Recommend therapists",
+        "Mental health helpline numbers",
+        "Mental health resources",
+        "I need counselling",
+        "Emergency mental health contacts",
+        "Professional support"
+      ],
+      "responses": [
+        "Here are some helpful resources: You can contact national mental health helplines like Tele-MANAS (14416 / 1800-891-4416), AASRA (+91 9820466726), Kiran (1800-599-0019), or Vandrevala Foundation (+91 9999 666 555). In the US/Canada, dial or text 988.",
+        "Connecting with a licensed therapist or mental health counsellor can provide deep healing. You can find therapists through online platforms like Practo, BetterHelp, or local wellness clinics.",
+        "If you are seeking immediate guidance, national mental health hotlines are free, confidential, and available 24/7. Remember, seeking help is a courageous sign of strength."
+      ]
+    },
+    {
+      "tag": "relaxation",
+      "patterns": [
+        "Can you teach me a relaxation exercise?",
+        "How to relax?",
+        "I need to calm down right now",
+        "Breathing exercises",
+        "Mindfulness exercise",
+        "Help me relax",
+        "Relaxation technique"
+      ],
+      "responses": [
+        "Let's try a relaxation technique: breathe in slowly through your nose for 4 seconds, hold your breath for 4 seconds, and exhale gently through your mouth for 4 seconds. Repeat this 3 times.",
+        "Try relaxing your shoulders right now. Unclench your jaw, soften your forehead, and let your body sink comfortably into your chair. Take a slow, gentle breath.",
+        "Imagine a calm, peaceful placeperhaps a beach with gentle waves or a quiet forest. Feel the warmth and calm surrounding you. Would you like another mindfulness exercise?"
+      ]
+    },
+    {
+      "tag": "sleep_issues",
+      "patterns": [
+        "I can't sleep",
+        "I have insomnia",
+        "Trouble sleeping",
+        "I keep waking up at night",
+        "My mind won't stop racing at bedtime",
+        "I have sleepless nights",
+        "Can't fall asleep"
+      ],
+      "responses": [
+        "Sleep difficulties often happen when our mind is trying to process too much at once. Try writing down your thoughts in a notebook to empty your mind before bed.",
+        "A soothing bedtime routine can help: dim the lights 30 minutes before bed, avoid phone screens, listen to calm sounds or white noise, and practice slow breathing.",
+        "Try the 4-7-8 breathing method: Inhale for 4 seconds, hold for 7 seconds, and exhale smoothly for 8 seconds. It signals your nervous system to relax."
+      ]
+    },
+    {
+      "tag": "overwhelmed",
+      "patterns": [
+        "I feel overwhelmed",
+        "Everything is falling apart",
+        "Too many things at once",
+        "I can't manage everything",
+        "I'm drowning in problems",
+        "It is too much for me"
+      ],
+      "responses": [
+        "When everything feels too big, bring your attention to just this single minute. You don't have to solve tomorrow's problems today.",
+        "It's completely normal to feel overwhelmed when many demands pile up. Let's take a deep breath together. What is one small thing you can let go of today?",
+        "You do not have to carry the whole world on your shoulders. Give yourself permission to pause, rest, and reset. Would you like a relaxation exercise?"
+      ]
+    },
+    {
+      "tag": "self_harm",
+      "patterns": [
+        "I want to hurt myself",
+        "I want to die",
+        "I'm having suicidal thoughts",
+        "I don't want to live anymore",
+        "I want to end my life",
+        "Kill myself",
+        "Hurt myself"
+      ],
+      "responses": [
+        "I am very concerned to hear this. Your life has immense value, and you do not have to face this alone. Please reach out right now to someone who can help: Call Tele-MANAS at 14416 or AASRA at +91 9820466726 (India), or call/text 988 (US/Canada). People care about you and want to support you.",
+        "Please stay safe. If you are in immediate danger or feeling overwhelmed by thoughts of self-harm, please call emergency services or a 24/7 crisis helpline right away: Tele-MANAS (14416), AASRA (+91 9820466726), or 988. There is hope, and help is available."
+      ]
+    },
+    {
+      "tag": "positive_affirmations",
+      "patterns": [
+        "Give me a positive quote",
+        "Affirmation of the day",
+        "Inspire me",
+        "Say something positive",
+        "Cheer me up",
+        "Positive thoughts"
+      ],
+      "responses": [
+        "Here is your affirmation: 'I am worthy of peace, happiness, and healing. Every day is a fresh beginning.'",
+        "'You do not have to be perfect to be amazing.' Be proud of showing up today!",
+        "'Breathe in strength, breathe out doubt.' You are capable of overcoming challenges one step at a time.",
+        "'It's okay to take things slow. Great things take time to unfold.'"
+      ]
+    },
+    {
+      "tag": "anger",
+      "patterns": [
+        "I feel so angry",
+        "I am furious",
+        "I can't control my anger",
+        "I feel irritated and mad",
+        "I'm so frustrated",
+        "Everything annoys me"
+      ],
+      "responses": [
+        "Anger is a natural emotion that often signals when our boundaries have been crossed or when we feel unheard. Let's take a deep breath to ground ourselves first.",
+        "When anger flares, try stepping away from the situation for 5 minutes. Take deep belly breaths and count backward from 10 to give your mind space to cool down.",
+        "Physical movement, like a walk or squeezing a stress ball, can help discharge excess adrenaline. Would you like a calming breathing exercise?"
+      ]
+    }
+  ]
+}

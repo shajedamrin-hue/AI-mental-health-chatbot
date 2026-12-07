@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot for Mental Health Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="page">
+        <header class="app-header">
+            <div class="avatar-container">
+                <img src="{{ url_for('static', filename='images/chatlogo1.png') }}" alt="Star Avatar" class="header-logo">
+                <span class="status-dot" title="Online"></span>
+            </div>
+            <div class="header-text">
+                <h1 class="app-title">Chatbot for Mental Health Support</h1>
+                <p class="subtext">Hi, I'm <strong>Star (Your Buddy)</strong>. I'm here to listen, support, and help you feel better.</p>
+                <div class="badge-safe">🔒 Safe • Judgment-Free • Confidential</div>
+            </div>
+        </header>
+
+        <section class="chat-area">
+            <!-- Quick Prompts / Tags -->
+            <div class="quick-tags">
+                <button class="chip" onclick="quickSend('I feel anxious today')">😰 Feeling Anxious</button>
+                <button class="chip" onclick="quickSend('I am overwhelmed by stress')">😫 Overwhelmed</button>
+                <button class="chip" onclick="quickSend('Can you teach me a relaxation exercise?')">🧘 Relaxation Exercise</button>
+                <button class="chip" onclick="quickSend('Give me some coping strategies')">💡 Coping Strategies</button>
+                <button class="chip" onclick="quickSend('Mental health helpline numbers')">📞 Helplines</button>
+            </div>
+
+            <!-- Messages Area -->
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <div class="message-content">
+                        Hello! 👋 I'm <strong>Star</strong>, your mental health companion. How are you feeling today? You can share whatever is on your mind.
+                    </div>
+                    <span class="message-time" id="welcome-time"></span>
+                </div>
+            </div>
+
+            <!-- Input Bar -->
+            <div class="chat-input">
+                <input type="text" id="input-message" placeholder="Type how you are feeling..." autocomplete="off">
+                <button id="send-button" title="Send Message">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="22" width="22" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <footer class="app-footer">
+            <small>If you or someone you know is in crisis, please call emergency services or dial <strong>14416 / 988</strong>.</small>
+        </footer>
+    </div>
+
+    <script>
+        $SCRIPT_ROOT = {{ request.script_root | tojson }};
+    </script>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
+
